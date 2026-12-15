@@ -1,0 +1,49 @@
+#cc-youtube-rotate {
+  position: relative !important;
+  display: inline-flex !important;
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  justify-content: center !important;
+  align-items: center !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
+  flex: 0 0 36px !important;
+  align-self: center !important;
+  margin: 0 6px !important;
+  background: rgba(0, 0, 0, .3) !important;
+  border-radius: 50% !important;
+  opacity: .85;
+}
+#cc-youtube-rotate > svg {
+  display: block !important;
+  width: 30px !important;
+  height: 30px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  fill: white;
+}
+#cc-rotate-tip {
+  font: 500 13px/15px Roboto, Arial, sans-serif;
+  position: fixed;
+  padding: 5px 9px;
+  transform: translateY(-150%);
+  pointer-events: none;
+  color: #eee;
+  border-radius: 2px;
+  background: rgba(28, 28, 28, .9);
+  text-shadow: 0 0 2px rgba(0, 0, 0, .5);
+  z-index: 10001;
+}
+body.no-scroll #cc-rotate-tip {
+  font-size: 20px;
+  line-height: 22px;
+  padding: 8px 9px;
+  transform: translateY(-75%);
+}
+video[data-cc-rotate] {
+  rotate: var(--cc-angle) !important;
+  scale: var(--cc-fit) !important;
+  transform-origin: center !important;
+}

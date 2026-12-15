@@ -27,6 +27,7 @@ async function refresh() {
   document.querySelector(`[name=seconds][value="${duration(local.seconds)}"]`).checked=true;
   $('format').value=recordingFormat(local.format);
   $('folder').textContent=local.sharedFolderPath ? `공통 저장 폴더: ${local.sharedFolderPath}` : '공통 저장 폴더: 설정에서 확인';
+  $('folder').title=local.sharedFolderPath || '';
   const key=commands.find(c=>c.name==='record')?.shortcut;
   $('shortcut').textContent=key ? `녹음 단축키: ${key}` : '단축키 미등록 · 설정에서 지정해 주세요.';
   state=session.audioState || {};render();
